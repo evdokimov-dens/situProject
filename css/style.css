@@ -4,11 +4,10 @@
 html {
   font-size: 16px;
 }
-.body {
+body {
   font-family: "Forum", serif;
   font-family: "Satoshi", sans-serif;
 }
-
 .main-bg {
   width: 100%;
   height: 100vh;
@@ -66,8 +65,8 @@ html {
   border-radius: 12px;
   background: var(--background-default, #0a0b0a);
   padding: 8px;
-  margin-top: 72px;
-  margin-left: 72px;
+  margin-top: 52px;
+  margin-left: 52px;
 }
 .header-menu-toggle {
   width: 41px;
@@ -115,4 +114,12 @@ html {
   line-height: 130%;
   letter-spacing: 1px;
   text-transform: uppercase;
+}
+.bg-img {
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 16px;
+}
+.header-title {
+  position: absolute;
 }
