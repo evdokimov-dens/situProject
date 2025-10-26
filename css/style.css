@@ -137,6 +137,7 @@ body {
   display: block;
 }
 .side-images {
+  position: relative;
   display: grid;
   grid-template-rows: 1fr 1fr 1fr;
   gap: 15px;
@@ -147,6 +148,100 @@ body {
   height: 100%;
   object-fit: cover;
   border-radius: 16px;
+}
+.side-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px; /* если нужен скругленный стиль */
+}
+.menu-badge {
+  position: absolute;
+  width: 127px;
+  right: 0px;
+  top: 280px;
+  border-radius: 24px 0 0 0;
+  background: var(--background-default, #0a0b0a);
+  color: #fff;
+  padding: 18px 0px 10px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  color: var(--text-default, #efe7d2);
+  font-family: "Forum";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 100%; /* 16px */
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.reservation-badge {
+  position: absolute;
+  width: 127px;
+  right: 58px;
+  top: 630px;
+  border-radius: 24px 0 0 0;
+  background: var(--background-default, #0a0b0a);
+  color: #fff;
+  padding: 18px 0px 10px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  color: var(--text-default, #efe7d2);
+  font-family: "Forum";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 100%; /* 16px */
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.restaurant-badge {
+  position: absolute;
+  width: 220px;
+  right: 0;
+  top: 968px;
+  border-radius: 24px 0 0 0;
+  background: var(--background-default, #0a0b0a);
+  color: #fff;
+  padding: 18px 0px 10px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  color: var(--text-default, #efe7d2);
+  font-family: "Forum";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 100%; /* 16px */
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.menu-arrow {
+  display: flex;
+  align-items: center;
+}
+.menu-main-svg {
+  display: flex;
+  width: 36px;
+  height: 36px;
+  padding: 6px 12px;
+  border-radius: 500px;
+  border: 1px solid var(--border-default, rgba(239, 231, 210, 0.15));
+  background: var(--background-muted, rgba(24, 24, 24, 0.5));
 }
 .header-title {
   position: absolute;
@@ -179,7 +274,7 @@ body {
   border-radius: 24px 0 0 0;
   background: var(--background-default, #0a0b0a);
 }
-.main-svg {
+.social-main-svg {
   display: flex;
   width: 36px;
   height: 36px;
